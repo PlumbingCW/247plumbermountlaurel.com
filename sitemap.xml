@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://247plumbermountlaurel.com/about/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/basement-waterproofing/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://247plumbermountlaurel.com/basement-waterproofing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sump-2-a2ec3f9c55.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
   <url><loc>https://247plumbermountlaurel.com/blog/acid-for-clogged-drains-mount-laurel-nj/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://247plumbermountlaurel.com/blog/basement-waterproofing-cost-mount-laurel-nj/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://247plumbermountlaurel.com/blog/frozen-pipe-repair-mount-laurel-nj/</loc><lastmod>2026-10-15</lastmod></url>
@@ -18,41 +18,41 @@
   <url><loc>https://247plumbermountlaurel.com/blog/sump-pump-installation-cost-mount-laurel-nj/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://247plumbermountlaurel.com/blog/tankless-water-heater-maintenance-cost-mount-laurel-nj/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://247plumbermountlaurel.com/blog/unclog-a-clogged-toilet-mount-laurel-nj/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/boiler-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/burst-pipe-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/commercial-plumbing/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://247plumbermountlaurel.com/boiler-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/boiler-x2-41512cd6ac.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/boiler-x1-2f102c63b4.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/foam-insulation-x1-e8f40ae2a5.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/backflow-1-d183eb8d0b.webp</image:loc></image:image></url>
   <url><loc>https://247plumbermountlaurel.com/contact/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/drain-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/faucet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/garbage-disposal-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/hydro-jetting/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://247plumbermountlaurel.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/shower-controls-x1-ea266c61e8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/garbage-disposal-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
   <url><loc>https://247plumbermountlaurel.com/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/leak-detection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-birchfield-mount-laurel/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-cherry-hill/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-evesham/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-larchmont-mount-laurel/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-laurel-creek-mount-laurel/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-masonville-mount-laurel/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-medford/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-moorestown/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-mount-holly/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-ramblewood-mount-laurel/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumber-rancocas-woods-mount-laurel/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/plumbing-installation/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://247plumbermountlaurel.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/thermal-ceiling-x1-ad776e89e2.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-birchfield-mount-laurel/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-cherry-hill/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/repair-2-ffd3721147.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-evesham/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-larchmont-mount-laurel/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-laurel-creek-mount-laurel/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-masonville-mount-laurel/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-medford/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-moorestown/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/repipe-2-e63b1a44aa.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-mount-holly/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/repair-2-ffd3721147.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-ramblewood-mount-laurel/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumber-rancocas-woods-mount-laurel/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/repair-3-a593493c88.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/basement-rough-in-x1-e12ab01fb9.webp</image:loc></image:image></url>
   <url><loc>https://247plumbermountlaurel.com/plumbing-services/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://247plumbermountlaurel.com/privacy-policy/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/repiping/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://247plumbermountlaurel.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/repipe-2-e63b1a44aa.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://247plumbermountlaurel.com/service-area/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/sewer-inspection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/sewer-line-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/sewer-line-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/sump-pump-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/tankless-water-heater/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://247plumbermountlaurel.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sewer-excavation-x1-3b1d87ba66.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/sump-pump-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
   <url><loc>https://247plumbermountlaurel.com/terms-of-service/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/toilet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/water-heater-installation/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/water-heater-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/water-heater-replacement/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://247plumbermountlaurel.com/water-line-repair/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://247plumbermountlaurel.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/relief-x1-5a00a621d2.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumbermountlaurel.com/water-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image><image:image><image:loc>https://247plumbermountlaurel.com/assets/images/editorial/waterline-3-743cc80fca.webp</image:loc></image:image></url>
 </urlset>
